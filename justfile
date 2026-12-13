@@ -8,6 +8,7 @@ default:
 [doc("Check Nix, Markdown, the workflows, and this justfile")]
 [group("lint")]
 lint:
+    baskingspot-lint .
     nix fmt -- --ci
     oxfmt --check README.md AGENTS.md .github
     actionlint
