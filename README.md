@@ -26,7 +26,7 @@ Don't edit `Casks/` by hand. The next release overwrites it. To change a cask, c
 
 ## Work on it
 
-`nix develop` provides the tools, and `just ci` runs the lint.
+Direnv loads the dev shell from `.envrc`, which provides the tools. `just ci` runs the lint.
 
 ## License
 
